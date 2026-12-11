@@ -89,7 +89,22 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Reccobeats Agentic Access](https://apis.io/agentic-access/reccobeats/reccobeats-agentic-access/)
+- [ReccoBeats Agentic Access](https://apis.io/agentic-access/reccobeats/reccobeats-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [Album](https://apis.io/schemas/reccobeats/reccobeats-album/)
+- [Artist](https://apis.io/schemas/reccobeats/reccobeats-artist/)
+- [AudioFeatures](https://apis.io/schemas/reccobeats/reccobeats-audio-features/)
+- [Track](https://apis.io/schemas/reccobeats/reccobeats-track/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Reccobeats Context](https://apis.io/jsonld/reccobeats/reccobeats-context/)
 
 #### Collections (7)
 
@@ -103,29 +118,35 @@ Postman and Open Collection request collections.
 - [ReccoBeats Album Recommendation API](https://apis.io/collections/reccobeats/open-reccobeats-recommendation-api/)
 - [ReccoBeats Album Track API](https://apis.io/collections/reccobeats/open-reccobeats-track-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ReccoBeats API Rules](https://apis.io/rules/reccobeats/reccobeats-rules/)
+
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Reccobeats Domain Security](https://apis.io/security/reccobeats/reccobeats-domain-security/)
+- [ReccoBeats Domain Security](https://apis.io/security/reccobeats/reccobeats-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Reccobeats Plans Pricing](https://apis.io/plans/reccobeats/reccobeats-plans-pricing/)
+- [ReccoBeats Plans Pricing](https://apis.io/plans/reccobeats/reccobeats-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Reccobeats Rate Limits](https://apis.io/rate-limits/reccobeats/reccobeats-rate-limits/)
+- [ReccoBeats Rate Limits](https://apis.io/rate-limits/reccobeats/reccobeats-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Reccobeats Finops](https://apis.io/finops/reccobeats/reccobeats-finops/)
+- [ReccoBeats Finops](https://apis.io/finops/reccobeats/reccobeats-finops/)
 
 ## Where to find this API
 
@@ -133,22 +154,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://reccobeats.com)
 - [Documentation](https://reccobeats.com/docs/documentation/introduction)
+- [Changelog](https://reccobeats.com/docs/changelog)
 - [Blog](https://reccobeats.com/blog/rss.xml)
+- [Terms of service](https://reccobeats.com/docs/documentation/terms-of-service)
 
 ## API Evangelist rating
 
-**Kin Score 22.1** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 23.6** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 45.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 50.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 20.2 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 15.4** — agent-aware
+**Agent readiness 23.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -158,7 +181,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -171,8 +194,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/reccobeats/](https://apis.io/providers/reccobeats/).
 
