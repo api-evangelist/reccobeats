@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ReccoBeats is a free music recommendation and database API service. It exposes a REST API over a database of millions of tracks, artists, and albums, and a machine-learning recommendation engine that suggests tracks from seed tracks, artists, or albums. ReccoBeats also extracts Spotify-style audio features - acousticness, danceability, energy, instrumentalness, liveness, loudness, speechiness, tempo, and valence - either for a catalog track by ID or directly from an uploaded audio file. Resources can be addressed by ReccoBeats UUID or by Spotify ID, and the API requires no API key or authentication.
+ReccoBeats is a free music recommendation and database API service that provides developers with a RESTful interface to a massive catalog of music tracks, artists, and albums. The platform includes a machine‑learning recommendation engine that can suggest tracks based on seed tracks, artists, or albums, and offers Spotify‑style audio feature extraction such as acousticness, danceability, energy, instrumentalness, liveness, loudness, speechiness, tempo, and valence. Users can query resources using ReccoBeats UUIDs or Spotify IDs, and the API operates without requiring any API key or authentication, making it fully open and free for both personal and commercial use.
 
 **Areas:** Music · Recommendations · Audio Features · Audio Analysis · Music Database · Spotify Alternative
 
